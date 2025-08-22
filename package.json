@@ -1,0 +1,21 @@
+{
+  "name": "first-inversion-dark",
+  "displayName": "First Inversion Dark",
+  "description": "Nice to look at",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "First Inversion Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/First Inversion Dark-color-theme.json"
+      }
+    ]
+  }
+}
